@@ -1,7 +1,45 @@
 # Mini Drone Building Blocks - Arduino Core Components
 
 A collection of foundational Arduino sketches for developing mini drone systems. These files provide the essential building blocks for wireless control, advanced motion sensing, and sensor integration required for drone flight control applications.
+## Table of Contents
 
+1. [Project Overview](#project-overview)
+2. [File Structure and Components](#file-structure-and-components)
+   - [Emitter-controller-skeche.ino - Wireless Controller Transmitter](#1-emitter-controller-skecheino---wireless-controller-transmitter)
+   - [receiver-skeche-test.ino - Flight Control Receiver](#2-receiver-skeche-testino---flight-control-receiver)
+   - [Mpu6500SensorReading.ino - Advanced 9-Axis Motion Sensing](#3-mpu6500sensorreading.ino---advanced-9-axis-motion-sensing)
+   - [Accelerometter_and_gyroscope_test.ino - Basic MPU Sensor Testing](#4-accelerometter_and_gyroscope_testino---basic-mpu-sensor-testing)
+   - [scaning_for_MPU.ino - I2C Device Scanner](#5-scaning_for_mpuino---i2c-device-scanner)
+3. [Hardware Requirements](#hardware-requirements)
+   - [Core Components](#core-components)
+   - [Power and Connectivity](#power-and-connectivity)
+4. [Software Requirements](#software-requirements)
+   - [Arduino IDE Setup](#arduino-ide-setup)
+   - [Required Libraries](#required-libraries)
+   - [Library Installation](#library-installation)
+5. [Wiring Configurations](#wiring-configurations)
+   - [PS2 Controller to Arduino Nano (Transmitter)](#ps2-controller-to-arduino-nano-transmitter)
+   - [nRF24L01 to Arduino Nano (Both Units)](#nrf24l01-to-arduino-nano-both-units)
+   - [MPU-6050/9250 to Arduino Nano (Receiver)](#mpu-60509250-to-arduino-nano-receiver)
+6. [System Integration](#system-integration)
+   - [Communication Protocol](#communication-protocol)
+   - [Data Flow Architecture](#data-flow-architecture)
+   - [Performance Specifications](#performance-specifications)
+7. [Quick Start Guide](#quick-start-guide)
+   - [Step 1: Hardware Assembly](#step-1-hardware-assembly)
+   - [Step 2: Software Upload](#step-2-software-upload)
+   - [Step 3: System Testing](#step-3-system-testing)
+   - [Step 4: Calibration](#step-4-calibration)
+8. [Troubleshooting](#troubleshooting)
+   - [Wireless Communication Issues](#wireless-communication-issues)
+   - [Sensor Issues](#sensor-issues)
+   - [Data Transmission Issues](#data-transmission-issues)
+9. [Technical Notes](#technical-notes)
+   - [Power Considerations](#power-considerations)
+   - [Timing and Performance](#timing-and-performance)
+   - [Memory Usage](#memory-usage)
+10. [License](#license)
+11. [Acknowledgments](#acknowledgments)
 ## Project Overview
 
 This repository contains the core Arduino components that form the foundation of a mini drone control system:
